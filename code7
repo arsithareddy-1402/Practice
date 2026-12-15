@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inline Styling Demo</title>
+</head>
+<body>
+
+    <h1 style="color: blue; text-align: center;">
+        This is demo of inline styling
+    </h1>
+
+    <p style="color: red; font-size: 18px;">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+        At quam vero, odit veniam enim cum molestias tempore nam
+        doloribus reprehenderit natus, saepe temporibus adipisci
+        qui sapiente voluptatum. Aperiam, explicabo! Harum.
+    </p>
+
+    <p style="color: green; font-size: 18px;">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+        Nemo iure laudantium ex voluptas ab beatae, fuga harum optio
+        molestiae velit obcaecati, sequi, voluptatem vitae magnam
+        autem porro eveniet? Distinctio, recusandae.
+    </p>
+
+</body>
+</html>                               

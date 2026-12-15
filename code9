@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome to HTML</title>
+</head>
+<body>
+
+    <h1>Welcome to HTML</h1>
+
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Ea quia ratione vero, quisquam dolores illum reiciendis,
+        eveniet explicabo nobis accusantium voluptatibus iusto quo
+        expedita repudiandae quos. Rerum fugiat iure soluta.
+    </p>
+
+</body>
+</html>                                              
